@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="light" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KahrabaCalc — حاسبة الكهرباء وتكلفة الأجهزة (تونس، الجزائر، المغرب، ليبيا)</title>
+    <meta name="description" content="حاسبة استهلاك الكهرباء وتكلفة الأجهزة المنزلية كالمكيف والثلاجة والغسالة مع حساب دقيق لشرائح تعرفة STEG بتونس، سونلغاز بالجزائر، ONEE بالمغرب، وGECOL بليبيا." />
+    <meta name="keywords" content="حاسبة الكهرباء, فاتورة STEG, فاتورة سونلغاز, فاتورة ONEE, فاتورة كهرباء ليبيا GECOL, استهلاك المكيف, تكلفة تشغيل الأجهزة, KahrabaCalc, calcul facture steg, calcul sonelgaz, calcul onee maroc" />
+    <meta name="theme-color" content="#f8fafc" />
+
+    <!-- Immediate theme loader to prevent flash of unstyled theme (Defaults to Light) -->
+    <script>
+      try {
+        var t = localStorage.getItem('kahraba_calc_theme_v2');
+        if (t === 'dark') {
+          document.documentElement.classList.remove('light');
+          document.documentElement.classList.add('dark');
+          document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+          document.documentElement.classList.add('light');
+          document.documentElement.classList.remove('dark');
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    </script>
+    
+    <!-- Favicon, Apple Touch Icon & Web App Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://kharaba.site/" />
+
+    <!-- OpenGraph Metadata (PNG format required by Facebook, WhatsApp, Twitter, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KahrabaCalc" />
+    <meta property="og:title" content="KahrabaCalc — حاسبة الكهرباء وتكلفة الأجهزة (تونس، الجزائر، المغرب، ليبيا)" />
+    <meta property="og:description" content="حساب دقيق لشرائح تعرفة الكهرباء والغاز الطبيعي وقنينات البوطا وأجهزة المنزل في تونس، الجزائر، المغرب، وليبيا وفق أحدث القرارات الرسمية 2026." />
+    <meta property="og:image" content="https://kharaba.site/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://kharaba.site/" />
+    <meta property="og:locale" content="ar_TN" />
+    <meta property="og:locale:alternate" content="ar_DZ" />
+    <meta property="og:locale:alternate" content="ar_MA" />
+    <meta property="og:locale:alternate" content="ar_LY" />
+    
+    <!-- Twitter Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KahrabaCalc — حاسبة الكهرباء وتكلفة الأجهزة" />
+    <meta name="twitter:description" content="حساب دقيق لشرائح تعرفة الكهرباء والغاز الطبيعي وقنينات البوطا وأجهزة المنزل في تونس، الجزائر، المغرب، وليبيا." />
+    <meta name="twitter:image" content="https://kharaba.site/og-image.png" />
+    
+    <!-- Schema.org JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "KahrabaCalc",
+      "alternateName": "حاسبة الكهرباء والغاز المغاربية",
+      "url": "https://kharaba.site/",
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "description": "حاسبة استهلاك الكهرباء وتكلفة الأجهزة المنزلية والغاز وفق التعريفات الرسمية لشركات STEG (تونس)، سونلغاز (الجزائر)، ONEE (المغرب)، وGECOL (ليبيا).",
+      "inLanguage": "ar",
+      "image": "https://kharaba.site/og-image.png",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://quge5.com/88/tag.min.js" data-zone="318692" async data-cfasync="false"></script>
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-500/20 selection:text-amber-300 font-sans min-h-screen">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
